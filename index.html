@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My UNT Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            font-size: 16px;
+            background-color: lightyellow;
+            color: black;
+            margin: 12px;
+            padding: 5px;
+        }
+
+        header {
+            background-color: darkgreen;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 26px;
+            margin: 8px;
+        }
+
+        nav {
+            margin-top: 8px;
+        }
+
+        a {
+            color: gold;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 5px 10px;
+        }
+
+        .block {
+            background-color: white;
+            width: 80%;
+            margin: 20px auto;
+            padding: 15px;
+            border: 2px dashed darkgreen;
+        }
+
+        h2 {
+            color: darkgreen;
+            border-bottom: 1px solid green;
+        }
+
+        .pic {
+            float: left;
+            width: 130px;
+            height: 130px;
+            margin-right: 12px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        th {
+            background-color: gold; 
+            padding: 6px;
+        }
+
+        td {
+            padding: 6px;
+            text-align: center;
+        }
+
+        button {
+            background-color: darkgreen;
+            color: white;
+            padding: 6px;
+        }
+
+        input {
+            padding: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: darkgreen;
+            color: white;
+        }
+
+        .footer-text {
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>UNT 2026 Target: State Grant</h1>
+        <nav>
+            <a href="#about">Profile</a> | <a href="#table">Stats</a> | <a href="#form">Contact</a>
+        </nav>
+    </header>
+
+    <div class="block" id="about">
+        <h2>My Plan</h2>
+        <img src="https://1s4oyld5dc.ucarecd.net/6933e77f-8ff8-4473-8479-94810875299d/" alt="My Photo" class="pic">
+        <p>Hi, this is my page about UNT. My subjects are geography and World History. I want to get a state grant in university. My max score on UNT prob exams right now is 96, but i really need 105+ points to be safe. So i need to study harder every day.</p>
+        <div style="clear: both;"></div>
+    </div>
+
+    <div class="block">
+        <h3>Enter Name</h3>
+        <input type="text" id="myinput">
+        <button onclick="sayhello()">Click</button>
+        <h2 id="result"></h2>
+    </div>
+
+    <div class="block" id="table">
+        <h2>UNT Results</h2>
+        <table border="1">
+            <tr>
+                <th>Test</th>
+                <th>Date</th>
+                <th>Geo</th>
+                <th>Hist</th>
+                <th>Total</th>
+            </tr>
+            <tr><td>Attempt 1</td><td>02.03</td><td>21</td><td>18</td><td>65</td></tr>
+            <tr><td>Attempt 2</td><td>11.03</td><td>24</td><td>21</td><td>76</td></tr>
+            <tr><td>Attempt 3</td><td>15.03</td><td>22</td><td>20</td><td>70</td></tr>
+            <tr><td>Attempt 4</td><td>25.03</td><td>28</td><td>26</td><td>85</td></tr>
+            <tr><td>Attempt 5</td><td>02.04</td><td>25</td><td>24</td><td>80</td></tr>
+            <tr><td>Attempt 6</td><td>12.04</td><td>32</td><td>31</td><td>96</td></tr>
+            <tr><td>Attempt 7</td><td>18.04</td><td>29</td><td>28</td><td>89</td></tr>
+            <tr><td>Attempt 8</td><td>22.04</td><td>30</td><td>32</td><td>92</td></tr>
+            <tr><td>Attempt 9</td><td>02.05</td><td>33</td><td>31</td><td>94</td></tr>
+            <tr><td>Attempt 10</td><td>10.05</td><td>32</td><td>33</td><td>93</td></tr>
+        </table>
+    </div>
+
+    <div class="block" id="box2">
+        <h2>Settings</h2>
+        <p>Click to change background color of this block:</p>
+        <button onclick="togglecolor()">Change Color</button>
+        <br><br>
+        <button onclick="openblock()">Show Info</button>
+        <div id="hidden text" style="display: none; margin-top: 10px;">
+            <p>Tip: Focus on historical dates and geography maps to get 105+ points.</p>
+        </div>
+    </div>
+
+    <div class="block" id="form">
+        <h2>Feedback</h2>
+        <p>Your Email:</p>
+        <input type="email" id="myemail" required>
+        <button onclick="alert('Done')">Send</button>
+    </div>
+
+    <footer>
+        <p class="footer-text">UNT Project - 10th Grade</p>
+    </footer>
+
+    <script>
+        function sayhello() {
+            let name = document.getElementById("myinput").value;
+            document.getElementById("result").innerHTML = "Welcome, " + name;
+        }
+
+        function togglecolor() {
+            let block = document.getElementById("box2");
+            block.style.backgroundColor = "black";
+            block.style.color = "white";
+        }
+
+        function openblock() {
+            alert("Showing tip...");
+            let secretDiv = document.getElementById("hidden text");
+            secretDiv.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
